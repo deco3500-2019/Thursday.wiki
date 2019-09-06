@@ -59,6 +59,9 @@ In the above design, we are more inclined to help patients improve their cogniti
 
 # 4.0 Plan of work
 
+![](https://i.imgur.com/Ir1rcqF.png)
+
+
 Before designing a product, we need to study the constraints of our design and its potential impact on users and the industry. A series of research tasks will help us understand in depth what our goal is to achieve with this application and help us refine our ideas. Good research will lead to good and useful ideas to meet the needs of our target users. Since our concept is about Alzheimer's patients, we will need a lot of preparatory work to support our concept.
 
 ## 4.1 Initial Requirement & Design
