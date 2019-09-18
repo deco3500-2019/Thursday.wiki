@@ -29,9 +29,9 @@ As the domain research, our group decided to better understand target groups. Ou
 
 ### Interview insight
 
-Cognitive dysfunction will be the most obvious symptom, and patients and their families need to spend a lot of time on interfering with symptoms.
-Early symptoms are inconspicuous and may need attention and relevant knowledge (may delay the treatment).
-Medication and maintain cognitive training are the common way for treatment. 
+1. Cognitive dysfunction will be the most obvious symptom, and patients and their families need to spend a lot of time on interfering with symptoms.
+2. Early symptoms are inconspicuous and may need attention and relevant knowledge (may delay the treatment).
+3. Medication and maintain cognitive training are the common way for treatment. 
 
 
 
