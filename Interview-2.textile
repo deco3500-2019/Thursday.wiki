@@ -1,0 +1,16 @@
+* Q: Hi. How are you?
+* R: Hi. How are you.
+* Q: Could you tell me who is the patient in your family?
+* R: My grandfather.
+* Q: And when did your grandfather start getting sick?
+* R: In my childhood, this is definitely a bad thing for children.
+* Q: Oh, that’s so bad. So what was your feeling at that time?
+* R: My grandfather has taken care of myself and treated me well since my childhood. It was so hard to accept that he gradually forgot me.
+* Q: For your family, how do you take care of him?
+* R: Since the Internet was not very popular at that time, we usually followed the doctor's advice. The doctor advised us to show him more old pictures and tell him something that had happened before. Then taking him out more often to see nature.
+* Q: For a  long time, what do you find most difficult about taking care of him?
+* R: The rapid decay of his memory is the most fatal to us. His body was failing because of the decay of his memory. And the saddest thing is that we can only watch the situation deteriorate and do nothing about it.
+* Q: Now what are you doing to take care of your grandfather?
+* R: My grandfather had gone out by himself due to an oversight. In the end, we had to ask the police for help to find our grandfather. We usually find someone to take care of our grandfather to avoid this kind of situation.
+* Q: Thanks for your responses.
+* R: Thank you.
