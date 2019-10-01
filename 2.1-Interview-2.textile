@@ -2,19 +2,22 @@ After doing an interview last week, our group originally tried to post informati
 
 This is an offline face-to-face survey. A friend of one of our team members was interviewed by us. Before the survey, she briefly told us about the current situation: her grandfather got Alzheimer's disease when she was in primary school, but died of other physical reasons several years ago.
 
-* Q: Hi. How are you?
-R: Hi. How are you.
-* Q: Could you tell me who is the patient in your family?
-R: My grandfather.
-* Q: And when did your grandfather start getting sick?
-R: In my childhood, this is definitely a bad thing for children.
-* Q: Oh, that’s so bad. So what was your feeling at that time?
-R: My grandfather has taken care of myself and treated me well since my childhood. It was so hard to accept that he gradually forgot me.
-* Q: For your family, how do you take care of him?
-R: Since the Internet was not very popular at that time, we usually followed the doctor's advice. The doctor advised us to show him more old pictures and tell him something that had happened before. Then taking him out more often to see nature.
-* Q: For a  long time, what do you find most difficult about taking care of him?
-R: The rapid decay of his memory is the most fatal to us. His body was failing because of the decay of his memory. And the saddest thing is that we can only watch the situation deteriorate and do nothing about it.
-* Q: Now what are you doing to take care of your grandfather?
-R: My grandfather had gone out by himself due to an oversight. In the end, we had to ask the police for help to find our grandfather. We usually find someone to take care of our grandfather to avoid this kind of situation.
-* Q: Thanks for your responses.
-R: Thank you.
+* Q : Hi. How are you?
+ R : Hi. How are you.
+* Q : Could you tell me who is the patient in your family? (Who cares for him usually?)
+R : My grandfather. My grandmother took care of my grandfather, and so because my parents were busy with work when I was young, so I lived with my grandparents, and my grandmother sometimes asked me to take care of my grandfather.
+* Q : And when did your grandfather start getting sick?
+R : In my childhood, this is definitely a bad thing for children.
+* Q : Oh, that’s so bad. So what was your feeling at that time?
+R : My grandfather has taken care of myself and treated me well since my childhood. It was so hard to accept that he gradually forgot me.
+* Q : For your family, how do you take care of him?
+R : Since the Internet was not very popular at that time, we usually followed the doctor's advice. The doctor advised us to show him more old pictures and tell him something that had happened before. Then taking him out more often to see nature.
+* Q : For a  long time, what do you find most difficult about taking care of him?
+R : The rapid decay of his memory is the most fatal to us. His body was failing because of the decay of his memory. And the saddest thing is that we can only watch the situation deteriorate and do nothing about it.
+* Q : Now what are you doing to take care of your grandfather?
+R : My grandfather had gone out by himself due to an oversight. In the end, we had to ask the police for help to find our grandfather. We usually find someone to take care of our grandfather to avoid this kind of situation.
+* Q : Thanks for your responses.
+R : Thank you.
+
+Because of the special nature of the condition, we avoid asking sensitive questions and try to give them a chance to tell their own story. During the interview, we know that a few years ago, when the technology was not particularly developed, the family members of these patients knew about the disease mainly from doctors, especially the elderly caretakers. In the past, they did not know how to seek help from the Internet and search for relevant information. After the survey, she explained that because her grandfather was an older man at the time of his illness, the main problem was memory loss and mobility problems caused by memory loss.
+
