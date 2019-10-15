@@ -22,9 +22,13 @@ record: ...
 
 ### Part 4: 
 Other questions about interface interaction and design...
+
 What do you think of the interface layout? Or is there anything else that could be improved?  
+
 Do you think the features/functions can meet the needs of users? 
+
 Do you think our application ‘Memory Trek’ is helpful for Alzheimer’s patients? 
+
 Any other suggestions…?
 
 
