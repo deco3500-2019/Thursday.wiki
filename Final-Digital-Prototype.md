@@ -44,14 +44,20 @@ Improve the time task, some users mentioned that many people cannot remember the
 
 The other changes include improving the profile page, adding two new pages, monthly summary, and linked account respectively. In order to allow our users easier to use the application, further optimization of our UI elements, more colour, bigger font, and button enhance the usability and overall efficiency. 
 
-## Login/Sign on
+## Login/Sign-on
 ![](https://imgur.com/AGOCWAm.png)
+
+In the login/sign-on functionality, there are no changes compared to high-fidelity prototype. The user could sign up for an account and login to memory trek, they will enter our main page. 
 
 ## Upload exercise
 ![](https://imgur.com/EdR8y3X.png)
 
+The home page will be displayed as a timeline arranged by month. The photo will be added to the timeline when users uploaded photos and descriptions. The user can click on the button under the photo to enter the exercise. Nowadays, people often use photos to record the moments of life, so we choose photos as a method for our memory exercise, users recall their experiences through photos. In the upload page, users will fill the form that includes the photo location, date and people. We think these three aspects are the most important part of one thing, we encourage users to recall these parts to help them remember the whole thing. 
+
 ## Memory Exercise
 ![](https://imgur.com/lfMx8wH.png)
+
+For the memory exercise of a photo, there three parts. We are implementing the time exercise in the prototype. The question will ask the user about the photo time. After user testing, we changed the time exercise from day to the month. Below the options, we have a reminder features, we do not want to our target users to feel the burden, the prompt setting can allow them when to think that it is difficult, they can get some information.
 
 ## Profile
 ![](https://imgur.com/R37AcUF.png)
