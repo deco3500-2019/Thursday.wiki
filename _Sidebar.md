@@ -12,3 +12,4 @@
 * [User testing evaluation](https://github.com/deco3500-2019/Thursday/wiki/User-testing-evaluation)
 * [Final digital prototype](https://github.com/deco3500-2019/Thursday/wiki/Final-Digital-Prototype)
 * [Team Contribution](https://github.com/deco3500-2019/Thursday/wiki/Team-contribution)
+* [Design Process](https://github.com/deco3500-2019/Thursday/wiki/Design-Process)
