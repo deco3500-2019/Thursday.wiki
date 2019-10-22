@@ -1,4 +1,7 @@
 # Story board
+
+With reference to domain research and interviews, we created a storyboard to demonstrate under what circumstances and how mobile apps work.
+
 ![](https://imgur.com/rpSViUt.png)
 
 # Low fidelity prototype
