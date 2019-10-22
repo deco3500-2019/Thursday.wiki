@@ -1,6 +1,6 @@
 # Team contribution
 
-### Yaxin Wang
+## Yaxin Wang
 * Wrote proposal document
 * Background research
 * Prepare interview, interview round 1
@@ -11,7 +11,7 @@
 * User test evaluation
 * Design process overview
 
-### Xinzhou Wu
+## Xinzhou Wu
 * Wrote proposal document
 * Background research
 * Prepare interview, interview round 2
