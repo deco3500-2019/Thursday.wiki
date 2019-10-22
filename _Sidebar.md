@@ -7,7 +7,7 @@
 * [Interview 2.0](https://github.com/deco3500-2019/Thursday/wiki/Interview-2.0)
 * [Medium fidelity prototype](https://github.com/deco3500-2019/Thursday/wiki/Medium-Fidelity-prototype)
 ### Sprint 3
-* [Week 13 - Stand Up Summary](https://github.com/deco3500-2019/Thursday/wiki/Week-13-Stand-up-Summary)
+* [Week 11 - Stand Up Summary](https://github.com/deco3500-2019/Thursday/wiki/Week-13-Stand-up-Summary)
 * [High fidelity prototype](https://github.com/deco3500-2019/Thursday/wiki/High-fidelity-prototype)
 * [User testing evaluation](https://github.com/deco3500-2019/Thursday/wiki/User-testing-evaluation)
 * [Final digital prototype](https://github.com/deco3500-2019/Thursday/wiki/Final-Digital-Prototype)
