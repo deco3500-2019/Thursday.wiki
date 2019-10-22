@@ -63,3 +63,14 @@ For the memory exercise of a photo, there three parts. We are implementing the t
 ![](https://imgur.com/R37AcUF.png)
 
 The profile page is our most improved from the high-fidelity prototype. In the profile, the user can change the avatar, username, etc. We have added the exercise summary feature, where users are able to access the number of days of this month, as well as the summary of the previous month. We use the circles and progress bars to represent the number of days in a month, which we believe could motivate users to use our application every day. In order to allow our target users easy to use, we have added the features of the linked account, users can connect their accounts with their family or caregivers. 
+
+## Theoretical concept
+
+**Awareness: social translucence**
+
+For Memory trek, we provide translucence for the patients and their family members or caregivers. In our application, we provide visibility and users can choose to connect accounts and allow their family or caregivers to access exercise information. User is selective in providing activities and allowing their families to help them upload photos/exercise. For families and caregivers, it is not transparent for patients’ activities, but they can collect information to perform the behaviour (help upload exercise/photos).
+
+**Privacy/security**
+
+As our background research, we went to keep the target user’s data secure and private because they are sensitive and consider their mental health. The Memory trek would protect the privacy of target users, we hope that they can do their memory exercise in a privacy environment, which is crucial for our project. For these reasons, we did not consider adding social features, only adding the function of connecting accounts, so that they can connect with trusted people for the easy use of the application. 
+
