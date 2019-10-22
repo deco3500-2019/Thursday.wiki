@@ -1,4 +1,4 @@
-# Story board
+# Storyboard
 
 With reference to domain research and interviews, we created a storyboard to demonstrate under what circumstances and how mobile apps work.
 
