@@ -42,3 +42,21 @@ Iconfinder. (2019). 3,825,000+ free and premium vector icons. SVG, PNG, AI, CSH 
 Freepik. (2019). Freepik | Download now millions of free vectors, photos and PSD files. [online] Available at: https://www.freepik.com/ [Accessed 24 Oct. 2019].
 
 Dropbox. (2019). iPhone X_MockUp.psd. [online] Available at: https://www.dropbox.com/s/j3b98cnkc4b8jbz/iPhone%20X_MockUp.psd?dl=0 [Accessed 24 Oct. 2019].
+
+Carvalho, B. (2019). Responsive slider timeline with Swiper. Retrieved 24 October 2019, from https://codepen.io/bcarvalho/pen/RZqmZX
+
+Pop, F. (2019). Quiz app interface. Retrieved 24 October 2019, from https://codepen.io/FlorinPop17/pen/qqYNgW
+
+People Magazine Subscription. (2019). Retrieved 24 October 2019, from https://images.app.goo.gl/tFEGf6iPRgdhWYKx8
+
+People Magazine Subscription. (2019). Retrieved 24 October 2019, from
+ https://images.app.goo.gl/HWHhHfnwN4v7ccC78
+
+People Magazine Subscription. (2019). Retrieved 24 October 2019, from
+https://images.app.goo.gl/eZToBNfNRRA1bhob6
+
+People Magazine Subscription. (2019). Retrieved 24 October 2019, from
+https://images.app.goo.gl/AkwvsZzVgqu1fF6a8
+
+People Magazine Subscription. (2019). Retrieved 24 October 2019, from
+https://images.app.goo.gl/hs4EDvWjddeTqEz87
