@@ -19,7 +19,7 @@ As for the high fidelity prototype, we mail focused on improving the design sinc
 
 After designing the high fidelity prototype, we conducted user testing to gather feedback. From the user feedback, both the functionality and the UI design need to be improved. As for the functionality part, the sidebar may be deleted since not easy to use for Alzheimer’s patients. Time questions are suggested to use months rather than dates because it is difficult for many people to remember an accurate date. Moreover, the users may not be motivated to use the application, so we added friend function which enables them to socialize and communicates with other patients so that they will be more interested in using the application. Regarding the design part, the weakness is that the design is not that attractive and some design is a misunderstanding. Therefore, we improved the design of the buttons and used a histogram instead of the line graph.
 
-## Mobile technology
+## Social and mobile technology
 
 * Ubiquitous computing: 
 
