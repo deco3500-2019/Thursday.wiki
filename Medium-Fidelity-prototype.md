@@ -2,7 +2,7 @@
 ![](https://imgur.com/Hi2Zisd.png)
 ![](https://imgur.com/1XqUQwB.png)
 
-Before making the middle fidelity prototype, our team conducted a series of surveys on Alzheimer's disease and conducted surveys to determine the direction of software design. After a series of brainstorming and feedback from investigators, our group finally chose to analyze the memory of patients with Alzheimer's disease as the main aspect.
+Before making the medium-fidelity prototype, our team conducted a series of surveys on Alzheimer's disease and conducted surveys to determine the direction of software design. After a series of brainstorming and feedback from investigators, our group finally chose to analyze the memory of patients with Alzheimer's disease as the main aspect.
 
 After our group did the background research and draw the basic low fidelity prototype, we started to add detail functionality of this application. 
 In terms of functionality and design, we also refer to the previous survey, in the previous survey, studies have shown that for patients with Alzheimer's disease, one way to improve the retention and retrieval of information in AD is to use a mnemonic technique called spatial retrieval (SR). (Small, J. (2012))Combined with this survey we enhanced the design of the main function. 
