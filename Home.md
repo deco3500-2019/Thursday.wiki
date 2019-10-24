@@ -1,9 +1,15 @@
-Welcome to the Thursday wiki!
-#### Digital Prototype (https://xd.adobe.com/view/0831039e-181b-47ce-65ca-1a8e4fb6cbfe-7e00/)
+## Prototypes Links:
 
-#### Functional Prototype (https://s4415462-thursday.uqcloud.net/)
+Digital Prototype (https://xd.adobe.com/view/0831039e-181b-47ce-65ca-1a8e4fb6cbfe-7e00/)
 
-#### Design Process (https://github.com/deco3500-2019/Thursday/wiki/Design-Process)
+Functional Prototype (https://s4415462-thursday.uqcloud.net/)
+
+
+
+## Design document
+Proposal Document: https://github.com/deco3500-2019/Thursday/wiki/Proposal-document
+
+Design Process: https://github.com/deco3500-2019/Thursday/wiki/Design-Process
 
 ## Project Summary
 
