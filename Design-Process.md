@@ -43,6 +43,10 @@ In the design process, we conducted background research with the literature, and
 
 ## Showcase summary
 
+During the showcase, we demonstrated our final digital prototype and the main functionality website-based prototype to get feedback. One of the feedback is the UI design of the website-based prototype and final digital prototype is not consistent, so that the tutor misunderstood that the two prototypes are separate. Another feedback is that there is incomplete social functionality. Our social functionality is the linking account, which links family accounts to the patient account so that family members are able to help the patient to upload photos. However, in our final digital prototype, we only use one page to display the linked accounts, which caused others to misunderstand the purpose of the page. For the upload page, the feedback is not sure about the purpose of uploading photos, which means we should make it more understandable. In addition, we also got good feedback, thinking that our concept is interesting and helpful to others, not just for Alzheimer’s patients. Therefore, we think the application can be considered for the non-target audience to use.
+
+For future product, we will improve the application and implement more functions. Based on the showcase feedback, the first improvement is to change the design of the web-based prototype to a design that is similar to the final prototype. Besides, we should show how linking accounts work in the prototype, for example, including pages that shows the son logs in the linking account and uploads photos for his father. As for the upload page, we may need to add a tutorial to explain why do users need to upload photos themselves. Since we found that it is helpful to recall memory through pictures and corresponding information from the domain research, we may simply explain it to users so that they will not misunderstand what this page is for. For the newly added functions, we are considering adding questions about daily life in memory exercise to ensure that the patients are clear about common sense so that they will not make mistakes.
+
 
 ## Team contribution
 ### Yaxin Wang
