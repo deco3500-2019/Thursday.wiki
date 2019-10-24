@@ -1,4 +1,10 @@
 Welcome to the Thursday wiki!
+#### Digital Prototype (https://xd.adobe.com/view/0831039e-181b-47ce-65ca-1a8e4fb6cbfe-7e00/)
+
+#### Functional Prototype (https://s4415462-thursday.uqcloud.net/)
+
+#### Design Process (https://github.com/deco3500-2019/Thursday/wiki/Design-Process)
+
 ## Project Summary
 
 Alzheimer’s disease is one of the most common brain diseases worldwide, it affects memory, cognitive ability, and daily activities and performance. For our project domain, we decided is the intervention of Alzheimer’s disease. From our background research, we found that if the intervention is early having a positive effect on the symptoms. In our project, we chose to use some memory exercises to improve the cognitive of people with Alzheimer’s disease.
