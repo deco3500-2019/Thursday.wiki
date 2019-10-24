@@ -36,3 +36,9 @@ Rosenberg, L., & Nygård, L. (2016). Learning and knowing technology as lived ex
 Small, J. (2012). Memory training for persons with Alzheimer's disease. Alzheimer's & Dementia, 8(4), P376. doi: 10.1016/j.jalz.2012.05.1035,retrived from https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S1552526012011673
 
 Wilson, R., Rochon, E., Mihailidis, A., Leonard, C., Lim, M., & Cole, A. (2007). Examining effective communication strategies used by formal caregivers when interacting with Alzheimer’s disease residents during an activity of daily living (ADL). Brain And Language, 103(1-2), 199-200. doi: 10.1016/j.bandl.2007.07.126, from https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0093934X07002337
+
+Iconfinder. (2019). 3,825,000+ free and premium vector icons. SVG, PNG, AI, CSH and PNG format.. [online] Available at: https://www.iconfinder.com/ [Accessed 24 Oct. 2019].
+
+Freepik. (2019). Freepik | Download now millions of free vectors, photos and PSD files. [online] Available at: https://www.freepik.com/ [Accessed 24 Oct. 2019].
+
+Dropbox. (2019). iPhone X_MockUp.psd. [online] Available at: https://www.dropbox.com/s/j3b98cnkc4b8jbz/iPhone%20X_MockUp.psd?dl=0 [Accessed 24 Oct. 2019].
