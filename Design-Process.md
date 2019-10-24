@@ -21,7 +21,13 @@ After designing the high fidelity prototype, we conducted user testing to gather
 
 ## Mobile technology
 
-Ubiquitous computing: Our concept is to build a mobile application for Alzheimer’s disease patients to enhance their memory. The application is ubiquitous computing since it allows users to upload photos whenever and wherever they participate in an activity and want to save it as memory. Besides, they are able to do the memory exercise where the questions are generated from their uploaded photos at any time.
+* Ubiquitous computing: 
+
+Our concept is to build a mobile application for Alzheimer’s disease patients to enhance their memory. The application is ubiquitous computing since it allows users to upload photos whenever and wherever they participate in an activity and want to save it as memory. Besides, they are able to do the memory exercise where the questions are generated from their uploaded photos at any time.
+
+* Linking account: 
+
+From the user feedback to the high fidelity prototype, we added a social function which is the linking account to the prototype. The linking account links the family accounts to the patient account, which enables the family accounts to upload photos for the patient account so that the patient is able to focus on doing the memory exercise.
 
 ## Team contribution
 ## Project summary
