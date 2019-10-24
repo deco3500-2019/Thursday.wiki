@@ -29,6 +29,21 @@ Our concept is to build a mobile application for Alzheimer’s disease patients 
 
 From the user feedback to the high fidelity prototype, we added a social function which is the linking account to the prototype. The linking account links the family accounts to the patient account, which enables the family accounts to upload photos for the patient account so that the patient is able to focus on doing the memory exercise.
 
+## Project summary
+
+Alzheimer’s disease is one of the most common brain diseases worldwide, it affects memory, cognitive ability, and daily activities and performance. For our project domain, we decided is the intervention of Alzheimer’s disease. From our background research, we found that if the intervention is early having a positive effect on the symptoms. In our project, we chose to use some memory exercises to improve the cognitive of people with Alzheimer’s disease.
+
+We have developed an application that will support memory exercise for people with Alzheimer’ disease, the application we consider allows users to more easily to do the exercise based on their life experiences.  
+
+In the design process, we conducted background research with the literature, and conducted two rounds of interviews since we could not directly access the target users, we chose to interview their families. In order to improve our prototype, we did the user test, and the users were mainly their family members or people with certain knowledge of the disease. We have four iterations of digital prototype and a website as a based functionality prototype.
+
+**Project reflection**
+
+
+
+## Showcase summary
+
+
 ## Team contribution
 ### Yaxin Wang
 * Wrote proposal document
@@ -72,5 +87,3 @@ From the user feedback to the high fidelity prototype, we added a social functio
 * High-fidelity prototype user testing
 
 
-## Project summary
-## Showcase summary
